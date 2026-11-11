@@ -23,7 +23,7 @@ const timeline = [
     role: "Innovation / VDC Executive",
     company: "BNBuilders",
     detail:
-      "Built the VDC practice from zero into an enterprise capability: eight staff, zero voluntary turnover.",
+      "Founded the San Diego VDC practice and grew the Southern California group from one person to eight. Eight years of zero voluntary turnover.",
   },
   {
     period: "2009 – 2015",
@@ -119,7 +119,7 @@ export default function AboutPage() {
                 I&apos;ve built VDC capability from the ground up: organizational design, governance frameworks, and the structures that make a practice financially durable. I&apos;ve also watched that work stall at other organizations — not because of the technology, but because of where VDC sat structurally relative to the decisions it was expected to influence. That observation, repeated across enough contexts, became the methodology.
               </p>
               <p style={{ fontSize: "1.0625rem", color: "var(--text-primary)", lineHeight: 1.75, marginBottom: "20px" }}>
-                At Turner Construction, from 2009 to 2015, I co-founded the Southern California VDC practice and coached more than 15 project teams in VDC and lean across five countries. At BNBuilders, from 2015 to 2026, I built the VDC practice from zero into an enterprise capability and led it as Innovation / VDC Executive: eight staff, zero voluntary turnover.
+                At Turner Construction, from 2009 to 2015, I co-founded the Southern California VDC practice and coached more than 15 project teams in VDC and lean across five countries. At BNBuilders, from 2015 to 2026, I founded the San Diego VDC practice and grew the Southern California group from one person to eight, across San Diego, Los Angeles and Orange County, and Colorado. I led it as Innovation / VDC Executive, with eight years of zero voluntary turnover.
               </p>
               <p style={{ fontSize: "1rem", color: "var(--text-primary)", lineHeight: 1.75 }}>
                 I launched Everist Consulting in 2026 to work directly with GC executives and owner-side capital programs — hospital campuses, universities, data centers — on the organizational design decisions that determine whether VDC creates competitive advantage or just costs money.
