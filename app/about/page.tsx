@@ -20,23 +20,23 @@ const timeline = [
   },
   {
     period: "2015 – 2026",
-    role: "Innovation / VDC Executive",
+    role: "VDC Executive (2025 – 2026), BIM/Innovation Executive (2019 – 2025), BIM/Innovation Manager (2015 – 2019)",
     company: "BNBuilders",
     detail:
-      "Founded the San Diego VDC practice and grew the Southern California group from one person to eight. Eight years of zero voluntary turnover.",
+      "Built and led the San Diego VDC practice for 10 years, a team of eight. Eight years of zero voluntary turnover.",
   },
   {
     period: "2009 – 2015",
     role: "Manager, Integrated Building Solutions; Senior VDC Engineer",
     company: "Turner Construction",
     detail:
-      "Co-founded the Southern California VDC practice and coached more than 15 project teams in VDC and lean across five countries.",
+      "Coached project teams in VDC and Lean in the U.S., Vietnam, Indonesia, Malaysia and India.",
   },
   {
     period: "2000 – 2009",
     role: "Design practice",
     company: "",
-    detail: "Healthcare, lab, and federal buildings. Previously licensed in Arizona.",
+    detail: "Including healthcare, lab and federal buildings. Previously licensed architect, State of Arizona (2008 – 2009).",
   },
 ];
 
@@ -113,16 +113,16 @@ export default function AboutPage() {
                 Built from inside the problem.
               </h1>
               <p style={{ fontSize: "1rem", color: "var(--text-primary)", lineHeight: 1.75, marginBottom: "16px" }}>
-                Most VDC investments don&apos;t fail on technology. They fail at the moment someone needed the standing to decide something, and didn&apos;t have it, so the decision got deferred until it was expensive. I&apos;ve been inside that problem — across more than twenty-five years, multiple organizations, and both sides of the owner/contractor relationship.
+                Most VDC investments don&apos;t fail on technology. They fail at the moment someone needed the standing to decide something, and didn&apos;t have it, so the decision got deferred until it was expensive. I&apos;ve been inside that problem for more than twenty-five years, first in design firms and then with general contractors.
               </p>
               <p style={{ fontSize: "1rem", color: "var(--text-primary)", lineHeight: 1.75, marginBottom: "16px" }}>
                 I&apos;ve built VDC capability from the ground up: organizational design, governance frameworks, and the structures that make a practice financially durable. I&apos;ve also watched that work stall at other organizations — not because of the technology, but because of where VDC sat structurally relative to the decisions it was expected to influence. That observation, repeated across enough contexts, became the methodology.
               </p>
               <p style={{ fontSize: "1.0625rem", color: "var(--text-primary)", lineHeight: 1.75, marginBottom: "20px" }}>
-                At Turner Construction, from 2009 to 2015, I co-founded the Southern California VDC practice and coached more than 15 project teams in VDC and lean across five countries. At BNBuilders, from 2015 to 2026, I founded the San Diego VDC practice and grew the Southern California group from one person to eight, across San Diego, Los Angeles and Orange County, and Colorado. I led it as Innovation / VDC Executive, with eight years of zero voluntary turnover.
+                At Turner Construction, from 2009 to 2015, I coached project teams in VDC and Lean in the U.S., Vietnam, Indonesia, Malaysia and India. I joined BNBuilders in 2015 as BIM/Innovation Manager and left in 2026 as VDC Executive. I built and led the San Diego VDC practice for 10 years, a team of eight across San Diego and Orange County, with eight years of zero voluntary turnover.
               </p>
               <p style={{ fontSize: "1rem", color: "var(--text-primary)", lineHeight: 1.75 }}>
-                I launched Everist Consulting in 2026 to work directly with GC executives and owner-side capital programs — hospital campuses, universities, data centers — on the organizational design decisions that determine whether VDC creates competitive advantage or just costs money.
+                I launched Everist Consulting in 2026 to work directly with GC executives and owner-side capital programs — hospital campuses and universities — on the organizational design decisions that determine whether VDC creates competitive advantage or just costs money.
               </p>
             </div>
 
@@ -180,7 +180,7 @@ export default function AboutPage() {
                   Background
                 </div>
                 <p style={{ fontSize: "0.9375rem", color: "var(--text-primary)", lineHeight: 1.7 }}>
-                  I&apos;m an architect by training. Before construction I spent nine years in design practice on healthcare, lab and federal buildings, and I was previously licensed in Arizona. That trajectory shapes how the practice reads the seam between authored intent and built outcome — the territory where coordination decisions either preserve or unwind what was drawn.
+                  I&apos;m an architect by training. Before construction I spent nine years in design practice, including healthcare, lab and federal buildings. Previously licensed architect, State of Arizona (2008 – 2009). That trajectory shapes how the practice reads the seam between authored intent and built outcome — the territory where coordination decisions either preserve or unwind what was drawn.
                 </p>
               </div>
               <div
