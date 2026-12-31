@@ -3,9 +3,9 @@ import ContactClient from "./ContactClient";
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata({
-  title: "Contact — Book a Discovery Call",
+  title: "Contact",
   description:
-    "Book a 30-minute VDC Structural Diagnostic with Chris Everist. Based in San Diego, CA. Remote-first.",
+    "Send Chris Everist a note or book 30 minutes. Based in San Diego, CA.",
   path: "/contact",
 });
 
@@ -15,7 +15,7 @@ export default function ContactPage() {
       <section className="relative border-b border-[var(--rule-strong)] bg-[var(--bg)] pb-16 pt-32">
         <PageShell className="relative">
           <div className="eyebrow mb-6 block">
-            Discovery Call
+            Contact
           </div>
           <h1
             style={{
@@ -29,7 +29,7 @@ export default function ContactPage() {
               maxWidth: "560px",
             }}
           >
-            The 30-Minute VDC Structural Diagnostic.
+            Get in touch.
           </h1>
           <p
             style={{
@@ -40,21 +40,9 @@ export default function ContactPage() {
               marginBottom: "12px",
             }}
           >
-            No pitch. No proposal. A structured 30-minute conversation that
-            maps your current VDC structure against your stated outcomes — and
-            produces a clear picture of where the gap is.
-          </p>
-          <p
-            style={{
-              fontSize: "0.9375rem",
-              color: "var(--text-primary)",
-              lineHeight: 1.75,
-              maxWidth: "480px",
-            }}
-          >
-            Most conversations produce the structural diagnosis on their own. If
-            a formal engagement makes sense afterward, I&apos;ll scope it
-            specifically for your situation.
+            Send me a note or book 30 minutes. If it&apos;s about a project,
+            bring a recent one and we&apos;ll work through how the decisions got
+            made.
           </p>
         </PageShell>
       </section>

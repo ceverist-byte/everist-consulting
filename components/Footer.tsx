@@ -35,8 +35,7 @@ export default function Footer() {
                 maxWidth: "240px",
               }}
             >
-              The governance layer above coordination. For general
-              contractors and owner-side capital programs.
+              Design management and project delivery for general contractors.
             </p>
             <div
               style={{

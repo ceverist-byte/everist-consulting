@@ -4,7 +4,7 @@ import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata({
   title: "Selected Work",
-  description: "Engagement case studies in VDC operating model design.",
+  description: "Two case studies in overhead coordination on hotel renovations.",
   path: "/work",
 });
 
@@ -47,7 +47,7 @@ export default function WorkPage() {
               maxWidth: "680px",
             }}
           >
-            Each engagement begins the same way — with a structural diagnosis of how coordination decisions get made, who owns them, and what happens when they don&apos;t get made in time. The case studies below describe what that diagnosis surfaced, the intervention that followed, and the structural change the client retained. Method stays internal. Outcomes are the record.
+            Both engagements started with a coordination problem and a rough-in date. The case studies cover what we found, what got decided, and what the client&apos;s team carried forward.
           </p>
         </PageShell>
       </section>

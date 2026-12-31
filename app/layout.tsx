@@ -14,12 +14,14 @@ const interTight = Inter_Tight({
 
 export const metadata: Metadata = {
   title: {
-    default: "Everist Consulting — VDC Strategy & Operating Model Design",
+    default: "Christopher Everist: Design Management and Project Delivery",
     template: "%s | Everist Consulting",
   },
   description:
-    "VDC operating model design and AI advisory for general contractors and owner-side capital programs. Based in San Diego.",
+    "Design management, project delivery and VDC consulting for general contractors. Based in San Diego.",
   keywords: [
+    "design management",
+    "project delivery",
     "VDC consulting",
     "VDC operating model design",
     "construction technology strategy",
@@ -35,15 +37,15 @@ export const metadata: Metadata = {
     type: "website",
     url: "https://www.everistconsulting.com",
     siteName: "Everist Consulting",
-    title: "Everist Consulting — VDC Operating Model Design",
+    title: "Christopher Everist: Design Management and Project Delivery",
     description:
-      "VDC operating model design and AI advisory for general contractors and owner-side capital programs.",
+      "Design management, project delivery and VDC consulting for general contractors.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Everist Consulting — VDC Operating Model Design",
+    title: "Christopher Everist: Design Management and Project Delivery",
     description:
-      "VDC operating model design and AI advisory for general contractors and owner-side capital programs.",
+      "Design management, project delivery and VDC consulting for general contractors.",
   },
   metadataBase: new URL("https://www.everistconsulting.com"),
 };
@@ -68,7 +70,7 @@ export default function RootLayout({
                   name: "Everist Consulting",
                   url: "https://www.everistconsulting.com",
                   description:
-                    "Independent VDC operating model consultancy and AI advisory practice serving general contractors and owner-side capital programs in San Diego, California.",
+                    "Independent consulting practice in San Diego, California, working with general contractors on design management, project delivery and VDC.",
                   foundingDate: "2026",
                   founder: { "@id": "https://www.everistconsulting.com/#person" },
                   address: {
@@ -79,6 +81,8 @@ export default function RootLayout({
                   },
                   areaServed: "US",
                   knowsAbout: [
+                    "Design Management",
+                    "Project Delivery",
                     "Virtual Design and Construction",
                     "VDC Operating Model Design",
                     "Construction Technology Strategy",
@@ -106,6 +110,8 @@ export default function RootLayout({
                     addressCountry: "US",
                   },
                   knowsAbout: [
+                    "Design Management",
+                    "Project Delivery",
                     "Virtual Design and Construction",
                     "VDC Operating Model Design",
                     "Construction Technology Strategy",

@@ -3,7 +3,7 @@ import PageShell from "@/components/layout/PageShell";
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata({
-  title: "About Chris Everist — VDC Consulting",
+  title: "About Christopher Everist: Design Management and Project Delivery",
   description:
     "Founder of Everist Consulting. More than twenty-five years in design and construction, with VDC since 2009, including Turner Construction and BNBuilders. Based in San Diego.",
   path: "/about",
@@ -15,7 +15,7 @@ const timeline = [
     role: "Founder & Principal",
     company: "Everist Consulting",
     detail:
-      "Independent practice advising general contractors and owner-side capital programs on how VDC work is structured, governed, and owned.",
+      "Independent practice working with general contractors on how design and coordination decisions get made, and who owns them.",
     highlight: true,
   },
   {
@@ -27,7 +27,7 @@ const timeline = [
   },
   {
     period: "2009 – 2015",
-    role: "Manager, Integrated Building Solutions; Senior VDC Engineer",
+    role: "Manager, Integrated Building Solutions (2014 – 2015), Senior VDC Engineer (2009 – 2014)",
     company: "Turner Construction",
     detail:
       "Coached project teams in VDC and Lean in the U.S., Vietnam, Indonesia, Malaysia and India.",
@@ -116,13 +116,13 @@ export default function AboutPage() {
                 Most VDC investments don&apos;t fail on technology. They fail at the moment someone needed the standing to decide something, and didn&apos;t have it, so the decision got deferred until it was expensive. I&apos;ve been inside that problem for more than twenty-five years, first in design firms and then with general contractors.
               </p>
               <p style={{ fontSize: "1rem", color: "var(--text-primary)", lineHeight: 1.75, marginBottom: "16px" }}>
-                I&apos;ve built VDC capability from the ground up: organizational design, governance frameworks, and the structures that make a practice financially durable. I&apos;ve also watched that work stall at other organizations — not because of the technology, but because of where VDC sat structurally relative to the decisions it was expected to influence. That observation, repeated across enough contexts, became the methodology.
+                I&apos;ve built and led a VDC practice: organizational design, governance frameworks, and the structures that make a practice financially durable. I&apos;ve also watched that work stall at other organizations — not because of the technology, but because of where VDC sat structurally relative to the decisions it was expected to influence. That observation, repeated across enough contexts, became the methodology.
               </p>
               <p style={{ fontSize: "1.0625rem", color: "var(--text-primary)", lineHeight: 1.75, marginBottom: "20px" }}>
-                At Turner Construction, from 2009 to 2015, I coached project teams in VDC and Lean in the U.S., Vietnam, Indonesia, Malaysia and India. I joined BNBuilders in 2015 as BIM/Innovation Manager and left in 2026 as VDC Executive. I built and led the San Diego VDC practice for 10 years, a team of eight across San Diego and Orange County, with eight years of zero voluntary turnover.
+                At Turner Construction, from 2009 to 2015, I coached project teams in VDC and Lean in the U.S., Vietnam, Indonesia, Malaysia and India. I joined BNBuilders in 2015 as BIM/Innovation Manager and left in 2026 as VDC Executive. I built and led the San Diego VDC practice for 10 years, a team of eight across San Diego and Orange County, with eight years of zero voluntary turnover. The work covered labs, cGMP manufacturing, healthcare and higher education.
               </p>
               <p style={{ fontSize: "1rem", color: "var(--text-primary)", lineHeight: 1.75 }}>
-                I launched Everist Consulting in 2026 to work directly with GC executives and owner-side capital programs — hospital campuses and universities — on the organizational design decisions that determine whether VDC creates competitive advantage or just costs money.
+                I founded Everist Consulting in 2026 to work with general contractors on the decisions that determine whether VDC pays off or just costs money.
               </p>
             </div>
 
@@ -234,10 +234,8 @@ export default function AboutPage() {
             {timeline.map((t, i) => (
               <div
                 key={t.period}
+                className="grid grid-cols-1 gap-2 md:grid-cols-[160px_1fr] md:gap-8"
                 style={{
-                  display: "grid",
-                  gridTemplateColumns: "160px 1fr",
-                  gap: "32px",
                   paddingBottom: i < timeline.length - 1 ? "36px" : "0",
                   marginBottom: i < timeline.length - 1 ? "36px" : "0",
                   borderBottom: i < timeline.length - 1 ? "1px solid var(--rule-strong)" : "none",
@@ -379,7 +377,7 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
             <div>
               <div className="eyebrow" style={{ display: "block", marginBottom: "20px" }}>
-                Who I Work With
+                Who This Is For
               </div>
               <h2
                 style={{
@@ -453,7 +451,7 @@ export default function AboutPage() {
             Get in touch.
           </h2>
           <p style={{ fontSize: "0.9375rem", color: "var(--text-primary)", lineHeight: 1.7, marginBottom: "36px" }}>
-            The 30-minute VDC Structural Diagnostic maps your actual decision authority against your stated expectations. No pitch, no proposal — just a clear picture of where the gap is.
+            Send me a note or book 30 minutes.
           </p>
           <Link
             href="/contact"

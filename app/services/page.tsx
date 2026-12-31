@@ -176,7 +176,7 @@ export default function ServicesPage() {
               maxWidth: "560px",
             }}
           >
-            Three groups consistently benefit from this work.
+            This work is built for three groups.
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {audiences.map((a) => (

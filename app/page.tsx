@@ -1,12 +1,11 @@
 import Link from "next/link";
 import PageShell from "@/components/layout/PageShell";
-import QuoteRotator from "@/components/QuoteRotator";
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata({
-  title: "Everist Consulting — VDC Operating Model Design",
+  title: "Christopher Everist: Design Management and Project Delivery",
   description:
-    "VDC operating model design and AI advisory for general contractors and owner-side capital programs. Based in San Diego.",
+    "Chris Everist keeps design decisions ahead of the work in the field. Nine years in design practice, 16 at Turner and BNBuilders. San Diego.",
   path: "/",
 });
 
@@ -55,26 +54,31 @@ const bodyTextStyle = {
   lineHeight: 1.65,
 };
 
+const h3Style = {
+  color: pageText,
+  fontFamily: "var(--font-sans)",
+  fontSize: "clamp(1.25rem, 2vw, 1.5rem)",
+  fontWeight: 700,
+  letterSpacing: "-0.02em",
+  lineHeight: 1.2,
+  marginBottom: "12px",
+};
+
+const textLinkStyle = {
+  color: pageText,
+  fontSize: "0.9375rem",
+  fontWeight: 600,
+  textDecoration: "none",
+  borderBottom: `1px solid ${pageRule}`,
+  paddingBottom: "2px",
+  display: "inline-block",
+};
+
 const primaryCtaStyle = {
   background: pageFg,
   border: `1px solid ${pageFg}`,
   borderRadius: "3px",
   color: pageBg,
-  display: "inline-block",
-  fontSize: "0.875rem",
-  fontWeight: 700,
-  letterSpacing: "0.02em",
-  lineHeight: 1,
-  padding: "14px 22px",
-  textDecoration: "none",
-  textTransform: "uppercase" as const,
-};
-
-const secondaryCtaStyle = {
-  background: "transparent",
-  border: `1px solid ${pageFg}`,
-  borderRadius: "3px",
-  color: pageText,
   display: "inline-block",
   fontSize: "0.875rem",
   fontWeight: 700,
@@ -103,13 +107,13 @@ export default function Home() {
         <PageShell className="relative w-full">
           <div style={contentWrapStyle}>
             <div className="flex items-center gap-3" style={eyebrowStyle}>
-              VDC Operating Model Design · AI Advisory
+              Design Management · Project Delivery
               <span
+                className="hidden md:inline-block"
                 style={{
                   width: "40px",
                   height: "1px",
                   background: pageRuleStrong,
-                  display: "inline-block",
                 }}
               />
             </div>
@@ -125,29 +129,18 @@ export default function Home() {
                 marginBottom: "32px",
               }}
             >
-              You can win the argument with leadership and still lose, because the argument was never what stood in the&nbsp;way.
+              Keep design decisions ahead of the work in the&nbsp;field.
             </h1>
             <div style={{ maxWidth: "640px" }}>
-              <p style={{ ...bodyTextStyle, fontSize: "1.0625rem", marginBottom: "16px" }}>
-                People who push for better delivery spend years trying to convince owners and executives. The executive usually believes them already. What blocks the change sits upstream: a burn rate already approved, a fee that pays for hours, a contract that rewards guarding the schedule.
-              </p>
               <p style={{ ...bodyTextStyle, fontSize: "1.0625rem" }}>
-                What is the person you&apos;re trying to convince already on the hook for?
+                I&apos;m Chris Everist. I spent nine years in design practice, where the assumptions get made, and 16 years at general contractors, Turner and BNBuilders, where those assumptions turn up as problems. What I enjoy is getting the right people together early to work out what has to be locked now, what can wait, and who makes the call.
               </p>
-              <div style={{ marginTop: "24px" }}>
-                <Link
-                  href="/notes/stop-trying-to-convince-the-owner"
-                  style={{
-                    color: pageText,
-                    fontSize: "0.9375rem",
-                    fontWeight: 600,
-                    textDecoration: "none",
-                    borderBottom: `1px solid ${pageRule}`,
-                    paddingBottom: "2px",
-                    display: "inline-block",
-                  }}
-                >
-                  <span style={{ color: pageAccent }}>Read Note 14</span> →
+              <div className="flex flex-wrap gap-6" style={{ marginTop: "24px" }}>
+                <Link href="/work" style={textLinkStyle}>
+                  <span style={{ color: pageAccent }}>Selected work</span> →
+                </Link>
+                <Link href="/about" style={textLinkStyle}>
+                  <span style={{ color: pageAccent }}>About</span> →
                 </Link>
               </div>
             </div>
@@ -155,32 +148,104 @@ export default function Home() {
         </PageShell>
       </section>
 
-      {/* Quote rotator */}
-      <QuoteRotator />
+      {/* What I do */}
+      <section style={{ ...sectionStyle, borderTop: "none" }}>
+        <PageShell>
+          <div style={contentWrapStyle}>
+            <div style={eyebrowStyle}>What I do</div>
+            <h2 style={{ ...h2Style, marginBottom: "24px", maxWidth: "820px" }}>
+              Some decisions hold up the work. Those come first.
+            </h2>
+            <p style={{ ...bodyTextStyle, maxWidth: "720px" }}>
+              I work out which design decisions release which work, get the people who own them talking, and track each one until it has an answer. When the drawings don&apos;t settle a question, I model the condition so everyone is looking at the same thing. VDC and lean planning are the tools I use most.
+            </p>
+          </div>
+        </PageShell>
+      </section>
 
-      {/* From the Notes */}
+      {/* Selected work */}
       <section style={sectionStyle}>
         <PageShell>
           <div style={contentWrapStyle}>
-            <div style={eyebrowStyle}>From the Notes</div>
+            <div style={eyebrowStyle}>Selected work</div>
+            <h2 style={{ ...h2Style, marginBottom: "32px", maxWidth: "820px" }}>
+              Two recent engagements.
+            </h2>
+            <div style={{ maxWidth: "720px" }}>
+              <h3 style={h3Style}>Overhead coordination on a hotel renovation</h3>
+              <p style={{ ...bodyTextStyle, marginBottom: "16px" }}>
+                Steel, ductwork and ceilings were competing for the same few inches, with rough-in nine weeks out. Working with the field team, I modeled the conditions they were worried about. Five that would have failed at installation were found, measured and documented before rough-in.
+              </p>
+              <Link
+                href="/work/overhead-mep-sectional-study"
+                style={{ ...textLinkStyle, marginBottom: "40px" }}
+              >
+                <span style={{ color: pageAccent }}>Read the first engagement</span> →
+              </Link>
+              <h3 style={h3Style}>Four floors with no coordination model</h3>
+              <p style={{ ...bodyTextStyle, marginBottom: "16px" }}>
+                I scoped the scan, built the model and took it through coordination with the trades. Open items went onto one list with names and dates. One condition couldn&apos;t be solved in the field, so it went back to the design team.
+              </p>
+              <Link href="/work/scan-anchored-overhead-coordination" style={textLinkStyle}>
+                <span style={{ color: pageAccent }}>Read the second engagement</span> →
+              </Link>
+            </div>
+          </div>
+        </PageShell>
+      </section>
+
+      {/* Design management */}
+      <section style={sectionStyle}>
+        <PageShell>
+          <div style={contentWrapStyle}>
+            <div style={eyebrowStyle}>Design management</div>
+            <h2 style={{ ...h2Style, marginBottom: "24px", maxWidth: "820px" }}>
+              Six functions, each with an owner.
+            </h2>
+            <p style={{ ...bodyTextStyle, marginBottom: "16px", maxWidth: "720px" }}>
+              Alignment, design planning, constructability, communication, cost and quality all need managing from the day the team forms. Most teams can name them. Fewer can say who owns each one.
+            </p>
+            <Link href="/design-management" style={textLinkStyle}>
+              <span style={{ color: pageAccent }}>How I approach design management</span> →
+            </Link>
+          </div>
+        </PageShell>
+      </section>
+
+      {/* Background */}
+      <section style={sectionStyle}>
+        <PageShell>
+          <div style={contentWrapStyle}>
+            <div style={eyebrowStyle}>Background</div>
+            <h2 style={{ ...h2Style, marginBottom: "24px", maxWidth: "820px" }}>
+              Nine years in design, 16 with general contractors.
+            </h2>
+            <p style={{ ...bodyTextStyle, marginBottom: "16px", maxWidth: "720px" }}>
+              Architect by training. My design work included healthcare, lab and federal buildings. At Turner I coached project teams in VDC and Lean in the U.S. and four countries in Asia. At BNBuilders I built and led the San Diego VDC practice for 10 years, a team of eight. The work covered labs, cGMP manufacturing, healthcare and higher education. I founded Everist Consulting in 2026.
+            </p>
+            <Link href="/about" style={textLinkStyle}>
+              <span style={{ color: pageAccent }}>Full background</span> →
+            </Link>
+          </div>
+        </PageShell>
+      </section>
+
+      {/* Notes */}
+      <section style={sectionStyle}>
+        <PageShell>
+          <div style={contentWrapStyle}>
+            <div style={eyebrowStyle}>Notes</div>
             <h2 style={{ ...h2Style, marginBottom: "36px", maxWidth: "820px" }}>
               Published thinking.
             </h2>
             <div style={{ maxWidth: "820px" }}>
               {[
                 {
-                  num: "Note 14",
-                  title: "Stop Trying to Convince the Owner",
+                  num: "Note 08",
+                  title: "Products, Not Projects",
                   opener:
-                    "Leadership that won't change usually believes you already. It is bound by a constraint upstream, and that constraint is what to work on.",
-                  href: "/notes/stop-trying-to-convince-the-owner",
-                },
-                {
-                  num: "Note 13",
-                  title: "Whose Decision Is It, Actually",
-                  opener:
-                    "When a contractor punts its own means-and-methods decision to the owner, the delay isn't caution — it's a conviction nobody has formed yet.",
-                  href: "/notes/whose-decision-is-it-actually",
+                    "A serial builder who runs a portfolio as disconnected projects has built a system that cannot improve. Stabilize before you scale.",
+                  href: "/notes/products-not-projects",
                 },
                 {
                   num: "Note 12",
@@ -188,6 +253,13 @@ export default function Home() {
                   opener:
                     "Constructability review and value engineering are the same discipline, run as two separate exercises, both too late.",
                   href: "/notes/the-same-ledger",
+                },
+                {
+                  num: "Note 13",
+                  title: "Whose Decision Is It, Actually",
+                  opener:
+                    "When a contractor punts its own means-and-methods decision to the owner, the delay isn't caution. It's a conviction nobody has formed yet.",
+                  href: "/notes/whose-decision-is-it-actually",
                 },
               ].map((note, i) => (
                 <Link
@@ -200,46 +272,14 @@ export default function Home() {
                     borderTop: i === 0 ? "none" : `1px solid ${pageRule}`,
                   }}
                 >
-                  <div
-                    style={{
-                      ...eyebrowStyle,
-                      marginBottom: "10px",
-                    }}
-                  >
-                    {note.num}
-                  </div>
-                  <div
-                    style={{
-                      color: pageText,
-                      fontFamily: "var(--font-sans)",
-                      fontSize: "clamp(1.25rem, 2vw, 1.5rem)",
-                      fontWeight: 700,
-                      letterSpacing: "-0.02em",
-                      lineHeight: 1.2,
-                      marginBottom: "8px",
-                    }}
-                  >
-                    {note.title}
-                  </div>
-                  <p style={{ ...bodyTextStyle, maxWidth: "640px" }}>
-                    {note.opener}
-                  </p>
+                  <div style={{ ...eyebrowStyle, marginBottom: "10px" }}>{note.num}</div>
+                  <div style={{ ...h3Style, marginBottom: "8px" }}>{note.title}</div>
+                  <p style={{ ...bodyTextStyle, maxWidth: "640px" }}>{note.opener}</p>
                 </Link>
               ))}
             </div>
             <div style={{ marginTop: "8px" }}>
-              <Link
-                href="/notes"
-                style={{
-                  color: pageText,
-                  fontSize: "0.9375rem",
-                  fontWeight: 600,
-                  textDecoration: "none",
-                  borderBottom: `1px solid ${pageRule}`,
-                  paddingBottom: "2px",
-                  display: "inline-block",
-                }}
-              >
+              <Link href="/notes" style={textLinkStyle}>
                 <span style={{ color: pageAccent }}>All notes</span> →
               </Link>
             </div>
@@ -247,117 +287,13 @@ export default function Home() {
         </PageShell>
       </section>
 
-      {/* The practice */}
-      <section style={sectionStyle}>
-        <PageShell>
-          <div style={contentWrapStyle}>
-            <div style={eyebrowStyle}>The practice</div>
-            <h2 style={{ ...h2Style, marginBottom: "24px", maxWidth: "820px" }}>
-              The governance layer above coordination.
-            </h2>
-            <div style={{ maxWidth: "720px" }}>
-              <p style={{ ...bodyTextStyle, marginBottom: "28px" }}>
-                Everist Consulting is the independent practice of Christopher Everist, based in San Diego. The work sits on the layer most capital projects leave unowned: who makes the call while it is still cheap to make, and whether that call holds once the meeting ends. That means designing how VDC and AI programs are governed for general contractors, health systems, university capital programs, and CM and owner&apos;s rep principals. It is not software, modeling, or staffing.
-              </p>
-              <div className="flex flex-wrap gap-3">
-                <Link href="/services" style={secondaryCtaStyle}>
-                  Services
-                </Link>
-              </div>
-            </div>
-          </div>
-        </PageShell>
-      </section>
-
-      {/* Selected Work */}
-      <section style={sectionStyle}>
-        <PageShell>
-          <div style={contentWrapStyle}>
-            <div style={eyebrowStyle}>Selected Work</div>
-            <h2 style={{ ...h2Style, marginBottom: "20px", maxWidth: "820px" }}>
-              Engagements in practice.
-            </h2>
-            <div style={{ maxWidth: "640px" }}>
-              <p style={{ ...bodyTextStyle, marginBottom: "24px" }}>
-                A four-level hotel renovation, scanned to as-built accuracy in two days where no coordination model existed. A swim-lane exhibit routed every finding to a documented decision before modeling began. A constraint log shipped a week before rough-in, every open item carrying a name inside the client&apos;s own organization.
-              </p>
-              <Link
-                href="/work/scan-anchored-overhead-coordination"
-                style={{
-                  color: pageText,
-                  fontSize: "0.9375rem",
-                  fontWeight: 600,
-                  textDecoration: "none",
-                  borderBottom: `1px solid ${pageRule}`,
-                  paddingBottom: "2px",
-                  display: "inline-block",
-                  marginBottom: "32px",
-                }}
-              >
-                <span style={{ color: pageAccent }}>Read the engagement</span> →
-              </Link>
-              <p style={{ ...bodyTextStyle, marginBottom: "24px" }}>
-                The first engagement is documented. Six weeks of overhead MEP coordination on an active hotel renovation — five conditions that would have failed at installation, found, measured and documented before rough-in.
-              </p>
-              <Link
-                href="/work"
-                style={{
-                  color: pageText,
-                  fontSize: "0.9375rem",
-                  fontWeight: 600,
-                  textDecoration: "none",
-                  borderBottom: `1px solid ${pageRule}`,
-                  paddingBottom: "2px",
-                  display: "inline-block",
-                }}
-              >
-                <span style={{ color: pageAccent }}>Read the first engagement</span> →
-              </Link>
-            </div>
-          </div>
-        </PageShell>
-      </section>
-
-      {/* Section 5: Background */}
-      <section style={sectionStyle}>
-        <PageShell>
-          <div style={contentWrapStyle}>
-            <div style={eyebrowStyle}>Background</div>
-            <h2 style={{ ...h2Style, marginBottom: "20px", maxWidth: "820px" }}>
-              Twenty-five years inside the problem.
-            </h2>
-            <div style={{ maxWidth: "820px" }}>
-              <p style={{ ...bodyTextStyle, fontSize: "1.0625rem", marginBottom: "28px" }}>
-                More than twenty-five years in design and construction. Nine of them in architecture practice, then VDC from 2009 on: first at Turner Construction on international VDC and lean work, then more than a decade building and leading the VDC practice at a West Coast general contractor. Co-author of <em>BIM with the End in Mind</em> (USIBD, 2021).
-              </p>
-              <Link
-                href="/about"
-                style={{
-                  color: pageText,
-                  fontSize: "0.9375rem",
-                  fontWeight: 600,
-                  textDecoration: "underline",
-                  textDecorationColor: pageRule,
-                  textUnderlineOffset: "4px",
-                }}
-              >
-                Full background →
-              </Link>
-            </div>
-          </div>
-        </PageShell>
-      </section>
-
-      {/* Section 6: Notes by email */}
-      <section style={sectionStyle}>
+      {/* Notes by email */}
+      <section style={{ ...sectionStyle, borderTop: "none", paddingTop: 0 }}>
         <PageShell>
           <div style={contentWrapStyle}>
             <div style={eyebrowStyle}>Notes by Email</div>
-            <h2 style={{ ...h2Style, marginBottom: "12px", maxWidth: "820px" }}>
+            <p style={{ ...bodyTextStyle, marginBottom: "16px", maxWidth: "560px" }}>
               New notes when they publish.
-            </h2>
-            <p style={{ ...bodyTextStyle, marginBottom: "24px", maxWidth: "560px" }}>
-              Notes on VDC operating model design, governance, and the structural layer most construction firms skip.
             </p>
             <form
               action="https://buttondown.com/api/emails/embed-subscribe/EveristConsulting"
@@ -420,11 +356,14 @@ export default function Home() {
         </PageShell>
       </section>
 
-      {/* Section 7: CTA */}
+      {/* Contact */}
       <section style={{ ...sectionStyle, paddingBottom: "96px" }}>
         <PageShell>
           <div style={contentWrapStyle}>
-            <div style={eyebrowStyle}>The Diagnostic Question</div>
+            <div style={eyebrowStyle}>Contact</div>
+            <h2 style={{ ...h2Style, marginBottom: "20px", maxWidth: "820px" }}>
+              Get in touch.
+            </h2>
             <p
               style={{
                 ...bodyTextStyle,
@@ -433,7 +372,7 @@ export default function Home() {
                 maxWidth: "640px",
               }}
             >
-              A confident answer means coordination is governed. The absence of one is the signal.
+              I work with general contractors through Everist Consulting, based in San Diego.
             </p>
             <div className="flex flex-wrap items-center gap-4">
               <Link href="/contact" style={primaryCtaStyle}>
@@ -452,6 +391,9 @@ export default function Home() {
               >
                 chris@everistconsulting.com
               </a>
+              <Link href="/services" style={{ ...textLinkStyle, fontSize: "1rem" }}>
+                Services
+              </Link>
             </div>
           </div>
         </PageShell>

@@ -29,7 +29,7 @@ const afterExhibit = [
   "By the end of the week, every function on the log had a name inside their organization. Requests for information. Pricing. Submittals. Scheduling and field coordination. None of them mine.",
 ];
 
-const closing = "Rough-in starts this week. It is theirs.";
+const closing = "The list was theirs before rough-in started.";
 
 export default function ScanAnchoredOverheadCoordinationPage() {
   return (
