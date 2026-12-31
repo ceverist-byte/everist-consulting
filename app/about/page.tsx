@@ -15,7 +15,7 @@ const timeline = [
     role: "Founder & Principal",
     company: "Everist Consulting",
     detail:
-      "Independent practice working with general contractors on how design and coordination decisions get made, and who owns them.",
+      "I advise general contractors on how project delivery is governed: who owns each design and coordination decision, and how it gets checked.",
     highlight: true,
   },
   {
@@ -63,16 +63,6 @@ const audiences = [
     type: "General Contractors",
     description:
       "Mid-size to large GCs rebuilding VDC capability into something operationally durable — typically after growth, leadership transitions, or a recognition that the current structure can't produce the outcomes leadership expects.",
-  },
-  {
-    type: "Hospital & University Capital Programs",
-    description:
-      "Owner-side capital programs running healthcare, research, and institutional projects where coordination governance affects accreditation, opening dates, and patient care.",
-  },
-  {
-    type: "CM and Owner's Rep Principals",
-    description:
-      "Advising owners on project readiness before GC selection — particularly when project complexity or duration warrants structural diagnosis upstream.",
   },
 ];
 
@@ -156,7 +146,7 @@ export default function AboutPage() {
                   Co-author, <em>BIM with the End in Mind</em> (USIBD, 2021).
                 </p>
                 <p style={{ fontSize: "0.9375rem", color: "var(--text-primary)", lineHeight: 1.7, marginBottom: "12px" }}>
-                  Co-presenter, inaugural Agentic AI in Construction webinar with Datagrid (March 2025).
+                  Speaker, &ldquo;Build Your Own SOP AI Agent,&rdquo; Datagrid webinar (March 2025).
                 </p>
                 <p style={{ fontSize: "0.9375rem", color: "var(--text-primary)", lineHeight: 1.7, marginBottom: "12px" }}>
                   BIM seminar instructor, Woodbury University, San Diego, 2009
@@ -390,7 +380,7 @@ export default function AboutPage() {
                   lineHeight: 1.2,
                 }}
               >
-                GCs and owner-side capital programs with a structural problem to solve.
+                General contractors with a structural problem to solve.
               </h2>
               <p style={{ fontSize: "0.9375rem", color: "var(--text-primary)", lineHeight: 1.75 }}>
                 I don&apos;t work with firms that want help deploying a software platform. I work with leaders who have recognized that the technology isn&apos;t the bottleneck — the organization is.

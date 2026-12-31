@@ -6,7 +6,7 @@ import { pageMetadata } from "@/lib/metadata";
 export const metadata = pageMetadata({
   title: "Engagement 02: Scan-Anchored Overhead Coordination",
   description:
-    "A four-level hotel renovation scanned to as-built accuracy where no coordination model existed. A swim-lane exhibit routed every finding to a documented decision, and a constraint log shipped a week before rough-in with every open item carrying a name inside the client's organization.",
+    "A four-level hotel renovation with no coordination model. I scoped the scan and built the model from it. A swim-lane exhibit routed every finding to a documented decision, and a constraint log shipped a week before rough-in with every open item carrying a name inside the client's organization.",
   path: "/work/scan-anchored-overhead-coordination",
 });
 

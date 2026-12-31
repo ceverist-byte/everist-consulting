@@ -111,7 +111,7 @@ export default function WorkPage() {
                   marginBottom: "24px",
                 }}
               >
-                A four-level hotel renovation, scanned to as-built accuracy in two days where no coordination model existed. A swim-lane exhibit routed every finding to a documented decision before modeling began. A constraint log shipped a week before rough-in, every open item carrying a name inside the client&apos;s own organization.
+                A four-level hotel renovation with no coordination model. I scoped the scan and built the model from it. A swim-lane exhibit routed every finding to a documented decision before modeling began. A constraint log shipped a week before rough-in, every open item carrying a name inside the client&apos;s own organization.
               </p>
               <Link
                 href="/work/scan-anchored-overhead-coordination"
