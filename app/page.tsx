@@ -174,7 +174,7 @@ export default function Home() {
             <div style={{ maxWidth: "720px" }}>
               <h3 style={h3Style}>Overhead coordination on a hotel renovation</h3>
               <p style={{ ...bodyTextStyle, marginBottom: "16px" }}>
-                Steel, ductwork and ceilings were competing for the same few inches, with rough-in nine weeks out. Working with the field team, I modeled the conditions they were worried about. Five that would have failed at installation were found, measured and documented before rough-in.
+                Steel, ductwork and ceilings were competing for the same few inches, with rough-in nine weeks out. Working with the field team, I modeled the conditions they were worried about. Five that would have failed at installation were found and documented before rough-in.
               </p>
               <Link
                 href="/work/overhead-mep-sectional-study"

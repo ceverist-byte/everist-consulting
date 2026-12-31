@@ -169,7 +169,7 @@ export default function WorkPage() {
                   marginBottom: "24px",
                 }}
               >
-                Six weeks. Three floors of overhead MEP rough-in. At the start, rough-in was nine weeks out and steel fabrication needed about six of them. Five conditions that would have failed at installation, found, measured and documented before rough-in — at a precision the available 2D drawing tools could not generate.
+                Six weeks. Three floors of overhead MEP rough-in. At the start, rough-in was nine weeks out and steel fabrication needed about six of them. Five conditions that would have failed at installation, found and documented before rough-in.
               </p>
               <Link
                 href="/work/overhead-mep-sectional-study"

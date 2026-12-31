@@ -5,7 +5,7 @@ import { pageMetadata } from "@/lib/metadata";
 export const metadata = pageMetadata({
   title: "Engagement 01: Overhead MEP Coordination",
   description:
-    "A six-week overhead MEP coordination engagement on an active hotel renovation. Five conditions that would have failed at installation, found, measured and documented before rough-in.",
+    "A six-week overhead MEP coordination engagement on an active hotel renovation. Five conditions that would have failed at installation, found and documented before rough-in.",
   path: "/work/overhead-mep-sectional-study",
 });
 
@@ -92,7 +92,7 @@ export default function OverheadMepPage() {
               maxWidth: "680px",
             }}
           >
-            When the engagement started, overhead rough-in was nine weeks out and steel fabrication needed about six of them. The window for changing a routing decision was already closing. The operating standard set in the first session was simple: force decision. Not &ldquo;we will look into it.&rdquo; Six weeks later, five conditions that would have failed at installation had been found, measured and documented before rough-in — at a precision the available 2D drawing tools could not generate. Coordination decisions made before installation are inexpensive. The same decisions made after steel and ductwork are in place cost ten to a hundred times more — in rework, change orders, trade halts, and inspections that fail in occupied buildings. The window doesn&apos;t reopen.
+            When the engagement started, overhead rough-in was nine weeks out and steel fabrication needed about six of them. The window for changing a routing decision was already closing. The operating standard set in the first session was simple: force decision. Not &ldquo;we will look into it.&rdquo; Six weeks later, five conditions that would have failed at installation had been found and documented before rough-in. Coordination decisions made before installation are inexpensive. The same decisions made after steel and ductwork are in place cost ten to a hundred times more — in rework, change orders, trade halts, and inspections that fail in occupied buildings. The window doesn&apos;t reopen.
           </p>
         </PageShell>
       </section>
